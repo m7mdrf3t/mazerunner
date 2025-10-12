@@ -23,5 +23,5 @@ Each map is a `.txt` file representing a 2D grid. The following characters are u
 3.  **Important**: Ensure your map is a perfect rectangle (all lines have the same length) and contains exactly one `@` and one `X`.
 4.  Open `Program.cs` and add the path to your new file in the `levels` array:
     ```csharp
-    string[] levels = { "Maps/level1.txt", "Maps/level2.txt", "Maps/level3.txt" };
+    string[] levels = { "Maps/level1.txt", "Maps/level2.txt" };
     ```
